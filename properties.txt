@@ -1,0 +1,5 @@
+PROP0001|123 Jalan Ampang, Kuala Lumpur|1500.00|OCCUPIED
+PROP0002|456 Jalan Bukit Bintang, Kuala Lumpur|2000.00|OCCUPIED
+PROP0003|789 Jalan Tun Razak, Kuala Lumpur|1800.00|AVAILABLE
+PROP0004|321 Jalan Pudu, Kuala Lumpur|1200.00|OCCUPIED
+PROP0005|654 Jalan Imbi, Kuala Lumpur|2200.00|AVAILABLE

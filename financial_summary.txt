@@ -1,0 +1,127 @@
+MONTHLY FINANCIAL SUMMARY - 2026-01
+============================================================
+Generated Date: 2026-01-10
+
+INCOME:
+  Number of Payments Received: 1
+  Total Income: RM 1,500.00
+
+OUTSTANDING PAYMENTS:
+  Number of Outstanding Payments: 0
+  Total Outstanding Amount: RM 0.00
+
+FINANCIAL SUMMARY:
+  Total Income: RM 1,500.00
+  Total Outstanding: RM 0.00
+  Net Balance: RM 1,500.00
+
+Income Details:
+----------------------------------------------------------
+PAY0006 | PROP0001 | RM 1,500.00 | 2026-01-09
+============================================================
+MONTHLY FINANCIAL SUMMARY - 2024-05
+============================================================
+Generated Date: 2026-01-19
+
+INCOME:
+  Number of Payments Received: 0
+  Total Income: RM 0.00
+
+OUTSTANDING PAYMENTS:
+  Number of Outstanding Payments: 0
+  Total Outstanding Amount: RM 0.00
+
+FINANCIAL SUMMARY:
+  Total Income: RM 0.00
+  Total Outstanding: RM 0.00
+  Net Balance: RM 0.00
+============================================================
+MONTHLY FINANCIAL SUMMARY - 2024-02
+============================================================
+Generated Date: 2026-01-19
+
+INCOME:
+  Number of Payments Received: 4
+  Total Income: RM 6,500.00
+
+OUTSTANDING PAYMENTS:
+  Number of Outstanding Payments: 0
+  Total Outstanding Amount: RM 0.00
+
+FINANCIAL SUMMARY:
+  Total Income: RM 6,500.00
+  Total Outstanding: RM 0.00
+  Net Balance: RM 6,500.00
+
+Income Details:
+----------------------------------------------------------
+PAY0003 | PROP0001 | RM 1,500.00 | 2024-02-10
+PAY0005 | PROP0002 | RM 2,000.00 | 2024-02-20
+PAY0008 | PROP0001 | RM 1,500.00 | 2024-02-10
+PAY0009 | PROP0001 | RM 1,500.00 | 2024-02-10
+============================================================
+MONTHLY FINANCIAL SUMMARY - 2024-05
+============================================================
+Generated Date: 2026-01-19
+
+INCOME:
+  Number of Payments Received: 0
+  Total Income: RM 0.00
+
+OUTSTANDING PAYMENTS:
+  Number of Outstanding Payments: 0
+  Total Outstanding Amount: RM 0.00
+
+FINANCIAL SUMMARY:
+  Total Income: RM 0.00
+  Total Outstanding: RM 0.00
+  Net Balance: RM 0.00
+============================================================
+MONTHLY FINANCIAL SUMMARY - 2024-02
+============================================================
+Generated Date: 2026-01-19
+
+INCOME:
+  Number of Payments Received: 4
+  Total Income: RM 6,500.00
+
+OUTSTANDING PAYMENTS:
+  Number of Outstanding Payments: 0
+  Total Outstanding Amount: RM 0.00
+
+FINANCIAL SUMMARY:
+  Total Income: RM 6,500.00
+  Total Outstanding: RM 0.00
+  Net Balance: RM 6,500.00
+
+Income Details:
+----------------------------------------------------------
+PAY0003 | PROP0001 | RM 1,500.00 | 2024-02-10
+PAY0005 | PROP0002 | RM 2,000.00 | 2024-02-20
+PAY0008 | PROP0001 | RM 1,500.00 | 2024-02-10
+PAY0011 | PROP0001 | RM 1,500.00 | 2024-02-10
+============================================================
+MONTHLY FINANCIAL SUMMARY - 2024-02
+============================================================
+Generated Date: 2026-01-19
+
+INCOME:
+  Number of Payments Received: 4
+  Total Income: RM 6,500.00
+
+OUTSTANDING PAYMENTS:
+  Number of Outstanding Payments: 0
+  Total Outstanding Amount: RM 0.00
+
+FINANCIAL SUMMARY:
+  Total Income: RM 6,500.00
+  Total Outstanding: RM 0.00
+  Net Balance: RM 6,500.00
+
+Income Details:
+----------------------------------------------------------
+PAY0003 | PROP0001 | RM 1,500.00 | 2024-02-10
+PAY0005 | PROP0002 | RM 2,000.00 | 2024-02-20
+PAY0008 | PROP0001 | RM 1,500.00 | 2024-02-10
+PAY0012 | PROP0001 | RM 1,500.00 | 2024-02-05
+============================================================

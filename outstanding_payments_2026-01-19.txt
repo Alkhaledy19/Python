@@ -1,0 +1,17 @@
+OUTSTANDING PAYMENTS LIST
+============================================================
+Generated Date: 2026-01-19
+Total Number of Outstanding Payments: 4
+Total Outstanding Amount: RM 6,500.00
+
+Detailed List of Outstanding Payments:
+----------------------------------------------------------------------
+Payment ID   | Property ID  | Tenant ID  | Amount          | Due Date     | Days Overdue
+----------------------------------------------------------------------
+PAY0003      | PROP0001     | TEN0004    | RM 1,500.00     | 2024-02-05   | 714         
+PAY0005      | PROP0002     | TEN0005    | RM 2,000.00     | 2024-03-01   | 689         
+PAY0006      | PROP0001     | TEN0001    | RM 1,500.00     | 2024-01-15   | 735         
+PAY0008      | PROP0001     | TEN0004    | RM 1,500.00     | 2024-02-05   | 714         
+----------------------------------------------------------------------
+Total Outstanding: RM 6,500.00
+============================================================

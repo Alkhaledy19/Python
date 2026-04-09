@@ -1,0 +1,5 @@
+TEN0001|Ahmad Bin Abdullah|ahmad.abdullah@email.com|0123456789|PROP0001
+TEN0002|Siti Nurhaliza|siti.nurhaliza@email.com|0198765432|PROP0002
+TEN0003|Lee Wei Ming|lee.weiming@email.com|0112233445|PROP0004
+TEN0004|Tan Mei Lin|tan.meilin@email.com|0165544332|PROP0001
+TEN0005|Raj Kumar|raj.kumar@email.com|0134567890|PROP0002

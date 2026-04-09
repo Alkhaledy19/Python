@@ -1,0 +1,19 @@
+INCOME SUMMARY
+============================================================
+Generated Date: 2026-01-19
+Total Number of Paid Payments: 7
+Total Income: RM 11,500.00
+
+Detailed List of Paid Payments:
+------------------------------------------------------------
+Payment ID | Property ID | Tenant ID | Amount | Payment Date | Status
+PAY0002\ |  | TEN0002 | RM 2,000.00 | 2024-01-18 | PAID
+PAY0003 | PROP0001 | TEN0004 | RM 1,500.00 | 2024-02-10 | PAID
+PAY0005 | PROP0002 | TEN0005 | RM 2,000.00 | 2024-02-20 | PAID
+PAY0006 | PROP0001 | TEN0001 | RM 1,500.00 | 2026-01-09 | PAID
+PAY0007 | PROP0001 | TEN0001 | RM 1,500.00 | 2024-01-10 | PAID
+PAY0008 | PROP0001 | TEN0004 | RM 1,500.00 | 2024-02-10 | PAID
+PAY0012 | PROP0001 | PAY0011 | RM 1,500.00 | 2024-02-05 | PAID
+------------------------------------------------------------
+Total: RM 11,500.00
+============================================================
